@@ -432,6 +432,7 @@ const DADOS = {
          Campos: nome, nivel, logo, site (opcional)
   ========================================================================== */
   patrocinadores: [
+	{ nome: "Conformetal", nivel: "bronze", logo: "imagens/conformetal.png", site: "https://www.conformetal.pt/" },
     // Exemplos (apague ou substitua pelos reais):
     // { nome: "Empresa A", nivel: "diamante", logo: "imagens/empresaA.png", site: "https://exemplo.pt" },
     // { nome: "Empresa B", nivel: "ouro",     logo: "imagens/empresaB.png", site: "" },
@@ -443,7 +444,7 @@ const DADOS = {
   contactos: [
     { org: "Artigym · Escola de Ginástica de Braga", quem: "Prof. Rui Martins",     email: "artigym@artigym.com" },
     { org: "Desporto Escolar · AESAS",               quem: "Prof.ª Ana Paula Lima", email: "cfdesas@gmail.com" },
-    { org: "Associação de Pais",                     quem: "Sra. Catarina Antunes", email: "aesas2027@gmail.com" },
+    { org: "Associação de Pais",                     quem: "Sr. Filipe Coimbra", email: "aesas2027@gmail.com" },
   ],
   redes: {
     instagram: "https://www.instagram.com/artiesas.ginastica/",
