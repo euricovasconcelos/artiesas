@@ -1019,7 +1019,7 @@ function renderOrcamento(o){
   }).join('');
   html+='<div class="bud-row total"><span>Total necessário</span><b>'+eur(total)+'</b></div>';
   setHTML('orcamento',html);
-  var raised=Number(o.angariado)||0;
+  var raised=Number(o.angariado)||1250;
   var pct= total>0 ? Math.min(100,Math.round(raised/total*100)) : 0;
   el('budBar').style.width=pct+'%';
   el('budRaised').textContent=eur(raised);
