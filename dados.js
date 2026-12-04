@@ -432,10 +432,10 @@ const DADOS = {
          Campos: nome, nivel, logo, site (opcional)
   ========================================================================== */
   patrocinadores: [
-	{ nome: "Conformetal", nivel: "bronze", logo: "imagens/conformetal.png", site: "https://www.conformetal.pt/" },
     // Exemplos (apague ou substitua pelos reais):
     // { nome: "Empresa A", nivel: "diamante", logo: "imagens/empresaA.png", site: "https://exemplo.pt" },
     // { nome: "Empresa B", nivel: "ouro",     logo: "imagens/empresaB.png", site: "" },
+    { nome: "Conformetal", nivel: "bronze", logo: "imagens/conformetal.jpg", site: "https://www.conformetal.pt/" },
   ],
 
   /* ==========================================================================
