@@ -435,6 +435,7 @@ const DADOS = {
     // Exemplos (apague ou substitua pelos reais):
     // { nome: "Empresa A", nivel: "diamante", logo: "imagens/empresaA.png", site: "https://exemplo.pt" },
     // { nome: "Empresa B", nivel: "ouro",     logo: "imagens/empresaB.png", site: "" },
+     { nome: "Continente", nivel: "prata", logo: "imagens/continente.png", site: "https://www.continente.pt/" },
     { nome: "Conformetal", nivel: "bronze", logo: "imagens/conformetal.jpg", site: "https://www.conformetal.pt/" },
   ],
 
